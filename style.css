@@ -1,0 +1,100 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #fff;
+    color: #111;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 40px;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    font-weight: bold;
+}
+
+.logo span {
+    font-size: 12px;
+    font-weight: normal;
+}
+
+nav a {
+    margin-left: 14px;
+    text-decoration: none;
+    color: #222;
+    font-size: 14px;
+}
+
+.container {
+    max-width: 720px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.doc-header {
+    display: flex;
+    justify-content: flex-end;
+    font-size: 14px;
+}
+
+h1 {
+    margin-top: 40px;
+    font-size: 28px;
+}
+
+.note {
+    margin: 20px 0;
+}
+
+.sign-row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 60px;
+}
+
+.stamp {
+    text-align: left;
+}
+
+.circle {
+    width: 90px;
+    height: 90px;
+    border: 3px solid #4a63ff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #4a63ff;
+    margin-bottom: 10px;
+}
+
+.sign {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.qr-box {
+    width: 90px;
+    height: 90px;
+    border: 2px solid #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+footer {
+    margin-top: 80px;
+    padding: 20px;
+    text-align: center;
+    font-size: 13px;
+    border-top: 1px solid #eee;
+}
